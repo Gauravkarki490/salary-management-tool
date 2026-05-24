@@ -2,9 +2,10 @@
   "name": "backend",
   "version": "1.0.0",
   "main": "index.js",
-  "scripts": {
-      "test": "jest"
-  },
+"scripts": {
+  "dev": "ts-node-dev --respawn src/server.ts",
+  "test": "jest"
+},
   "keywords": [],
   "author": "",
   "license": "ISC",
